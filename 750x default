@@ -1,0 +1,30 @@
+(/) snare 38 (acoustic snare)
+(/) snare rim 37 (side stick)
+
+(/) left mid tom 48 (high-mid-tom)
+(/) left mid tom rim 50 (high tom)
+(/) right mid tom 45 (low tom)
+(/) right mid tom rim 47 (low mid-tom)
+(/) low floor tom 43 (high floor tom)
+(/) low floor tom rim 58 (vibraslap)   <<<<<<<<<<<<<
+
+(/) kick 36 (Electric Bass Drum or High Bass Drum)
+kick left 41 (extern) (low floor tom))
+cowbell 57 (crash Cymbal 2)
+
+left crash inner 49 (Crash Cymbal 1)
+left crash edge 55 (Splash Cymbal)
+left crash mute Key Pressure 55
+
+right ride bell 53 (ride bell)
+right ride middle 51 (ride cymbal 1)
+right ride edge 59 (ride cymbal 2)
+right ride mute Key Pressure 59
+
+hihat open 46 (open hi-hat)
+hihat chick 44 (pedal hi-hat)
+hihat half-open 23 (non GM)   <<<<<<<<<<<<<<<<
+(/) hihat closed 42 (closed hi-hat) 
+hi-hat controller CC 04
+
+kommt mit velocity 0 nochmal <<<<<<<<<<<<
